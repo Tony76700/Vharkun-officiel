@@ -1,196 +1,74 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<title>Carte des Territoires — Vharkun</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<style>
-body{
-    margin:0;
-    font-family:Arial, sans-serif;
-    background:#0b0b0b;
-    color:#e0e0e0;
-}
-
-/* ===== NAV ===== */
-nav{
-    background:#111;
-    padding:12px 20px;
-    border-bottom:1px solid #333;
-}
-nav a{
-    color:#ddd; PS : voici le code peux tu rajouter et je ferais un copier coller de tout 
-    margin-right:20px;
-    text-decoration:none;
-    font-weight:bold;
-}
-nav a:hover{color:#d0b26b;}
-
-/* ===== TITRES ===== */
-h1{
-    text-align:center;
-    margin:25px 0 10px;
-    color:#d0b26b;
-}
-.hint{
-    text-align:center;
-    opacity:0.7;
-    font-size:0.9em;
-    margin-bottom:25px;
-}
-
-/* ===== MAP ===== */
-.map-wrapper{
-    position:relative;
-    max-width:1200px;
-    margin:0 auto 40px;
-}
-.map-wrapper img{
-    width:100%;
-    display:block;
-    border:2px solid #333;
-}
-
-/* ===== QUADRILLAGE ===== */
-.grid-overlay{
-    position:absolute;
-    top:0;
-    left:0;
-    width:100%;
-    height:100%;
-    pointer-events:none;
-    background-image:
-        linear-gradient(to right, rgba(255,255,255,0.18) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255,255,255,0.18) 1px, transparent 1px);
-    background-size: 100px 100px;
-}
-
-/* ===== COORDONNÉES ===== */
-.coord-x, .coord-y{
-    position:absolute;
-    color:#d0b26b;
-    font-size:14px;
-    font-weight:bold;
-    opacity:0.9;
-    pointer-events:none;
-}
-
-.coord-x{
-    top:-22px;
-}
-.coord-y{
-    left:-22px;
-}
-
-/* ===== TERRITOIRES ===== */
-.zone{
-    position:absolute;
-    opacity:0.35;
-    border:3px solid rgba(255,255,255,0.6);
-    box-shadow:0 0 15px rgba(255,255,255,0.25);
-}
-
-/* COULEURS */
-.vharkun{ background:#c9a437; }
-.cendreval{ background:#7a1f1f; }
-.voilombre{ background:#1e6b6b; }
-.marches{ background:#2f6b2f; }
-
-/* ===== LÉGENDE ===== */
-.legend{
-    max-width:1200px;
-    margin:20px auto;
-    background:#111;
-    border:1px solid #333;
-    padding:15px;
-}
-.legend h3{
-    margin-top:0;
-    color:#d0b26b;
-}
-.legend span{
-    display:inline-block;
-    width:18px;
-    height:18px;
-    margin-right:10px;
-    vertical-align:middle;
-}
-
-/* ===== FOOTER ===== */
-.footer{
-    text-align:center;
-    padding:20px;
-    font-size:14px;
-    color:#777;
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carte des Territoires — Vharkun</title>
+    <meta name="description" content="Consultez les zones territoriales de Vhar’Kûn sur la carte de Desolate Lands et son quadrillage d’origine.">
+    <link rel="stylesheet" href="site.css">
+    <link rel="stylesheet" href="maps.css">
 </head>
-
 <body>
-
-<nav>
-    <a href="index.html">🏠 Accueil</a>
-    <a href="carte.html">🗺️ Carte RP</a>
-    <a href="wiki.html">📘 Wiki</a>
-</nav>
-
-<h1>🧭 Carte des Territoires</h1>
-<p class="hint">
-Carte publique à usage RP — Quadrillage utilisé pour conflits, expansion et événements.
-</p>
-
-<div class="map-wrapper">
-
-    <!-- IMAGE -->
-    <img src="./images/desolate_map.png" alt="Carte des territoires">
-
-    <!-- QUADRILLAGE -->
-    <div class="grid-overlay"></div>
-
-    <!-- AXE X (CHIFFRES) -->
-    <div class="coord-x" style="left:8%;">1</div>
-    <div class="coord-x" style="left:16%;">2</div>
-    <div class="coord-x" style="left:24%;">3</div>
-    <div class="coord-x" style="left:32%;">4</div>
-    <div class="coord-x" style="left:40%;">5</div>
-    <div class="coord-x" style="left:48%;">6</div>
-    <div class="coord-x" style="left:56%;">7</div>
-    <div class="coord-x" style="left:64%;">8</div>
-    <div class="coord-x" style="left:72%;">9</div>
-    <div class="coord-x" style="left:80%;">10</div>
-    <div class="coord-x" style="left:88%;">11</div>
-
-    <!-- AXE Y (LETTRES) -->
-    <div class="coord-y" style="top:10%;">A</div>
-    <div class="coord-y" style="top:20%;">B</div>
-    <div class="coord-y" style="top:30%;">C</div>
-    <div class="coord-y" style="top:40%;">D</div>
-    <div class="coord-y" style="top:50%;">E</div>
-    <div class="coord-y" style="top:60%;">F</div>
-    <div class="coord-y" style="top:70%;">G</div>
-    <div class="coord-y" style="top:80%;">H</div>
-    <div class="coord-y" style="top:90%;">I</div>
-
-    <!-- TERRITOIRES -->
-    <div class="zone vharkun" style="top:55%; left:40%; width:11%; height:5%;"></div>
-    <div class="zone cendreval" style="top:18%; left:65%; width:15%; height:13%;"></div>
-    <div class="zone voilombre" style="top:56%; left:62%; width:15%; height:10%;"></div>
-    <div class="zone marches" style="top:80%; left:60%; width:15%; height:11%;"></div>
-
+<a class="skip-site" href="#contenu">Aller au contenu</a>
+<div class="site-navigation">
+    <a class="site-brand" href="index.html">🜂 Vhar’Kûn</a>
+    <nav class="site-nav site-desktop" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html">Wiki</a>
+        <a href="royaumes.html">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html" aria-current="page">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
+        <a href="staff.html">Staff</a>
+    </nav>
+    <details class="site-mobile">
+        <summary>Menu</summary>
+        <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html">Wiki</a>
+        <a href="royaumes.html">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html" aria-current="page">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
+        <a href="staff.html">Staff</a>
+        </nav>
+    </details>
 </div>
-
-<div class="legend">
-    <h3>📍 Légende</h3>
-    <p><span class="vharkun"></span> Royaume de Vharkûn — La Couronne Brisée</p>
-    <p><span class="cendreval"></span> Royaume de Cendreval — Les Cendres Noires</p>
-    <p><span class="voilombre"></span> Royaume de Voilombre — L’Ordre du Voile</p>
-    <p><span class="marches"></span> Marches Libres — Les Communes Libres</p>
-</div>
-
-<div class="footer">
-Vharkun © 2025 — Carte territoriale publique
-</div>
-
+<main class="map-page">
+    <h1 id="contenu" tabindex="-1">🧭 Carte des Territoires</h1>
+    <p class="map-hint">Carte publique à usage RP. Les coordonnées sont celles du quadrillage imprimé sur la carte.</p>
+    <div class="map-tools">
+        <a href="carte.html">Carte du monde</a>
+        <a href="images/desolate_map.png">Agrandir la carte d’origine</a>
+    </div>
+    <div class="map-legend">
+        <h2>Les quatre royaumes</h2>
+        <ul>
+            <li><a href="royaume-vharkun.html"><span class="map-swatch vharkun" aria-hidden="true"></span><span><strong>Royaume de Vharkûn</strong><small>La Couronne Brisée</small></span></a></li>
+            <li><a href="royaume-cendreval.html"><span class="map-swatch cendreval" aria-hidden="true"></span><span><strong>Royaume de Cendreval</strong><small>Les Cendres Noires</small></span></a></li>
+            <li><a href="royaume-voilombre.html"><span class="map-swatch voilombre" aria-hidden="true"></span><span><strong>Royaume de Voilombre</strong><small>L’Ordre du Voile</small></span></a></li>
+            <li><a href="royaume-marches-libres.html"><span class="map-swatch marches" aria-hidden="true"></span><span><strong>Royaume des Marches Libres</strong><small>Les Communes Libres</small></span></a></li>
+        </ul>
+    </div>
+    <div class="map-picture">
+        <img src="images/desolate_map.png" alt="Carte de Desolate Lands, quadrillage original : lettres A à P, chiffres 1 à 17." width="850" height="850">
+        <a href="royaume-vharkun.html" class="map-zone vharkun" aria-label="Royaume de Vharkûn" style="top:54%;left:42%;width:10%;height:9%"><span>Couronne Brisée</span></a>
+        <a href="royaume-cendreval.html" class="map-zone cendreval" aria-label="Royaume de Cendreval" style="top:20%;left:65%;width:16%;height:12%"><span>Cendreval</span></a>
+        <a href="royaume-voilombre.html" class="map-zone voilombre" aria-label="Royaume de Voilombre" style="top:55%;left:65%;width:15%;height:11%"><span>Voilombre</span></a>
+        <a href="royaume-marches-libres.html" class="map-zone marches" aria-label="Royaume des Marches Libres" style="top:80%;left:60%;width:20%;height:15%"><span>Marches Libres</span></a>
+    </div>
+    <p class="map-note">Les zones colorées sont des repères indicatifs. Les frontières RP sont susceptibles d’évoluer.</p>
+</main>
+<footer class="map-footer">Vharkun © 2025–2026 — Carte des Territoires</footer>
 </body>
 </html>

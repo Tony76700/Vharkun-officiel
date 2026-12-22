@@ -2,175 +2,73 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Carte du Monde — Desolate Lands</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <style>
-        body {
-            margin: 0;
-            background: #0d0d0d;
-            color: #ddd;
-            font-family: Arial, sans-serif;
-            text-align: center;
-        }
-
-        h1 {
-            margin: 20px 0;
-        }
-
-        nav {
-            background: #111;
-            padding: 10px;
-            border-bottom: 1px solid #333;
-        }
-
-        nav a {
-            color: #ddd;
-            margin-right: 20px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        .hint {
-            font-size: 0.9em;
-            opacity: 0.7;
-            margin: 10px 0 30px;
-        }
-
-        /* Carte */
-        .map-wrapper {
-            position: relative;
-            max-width: 1200px;
-            margin: 20px auto;
-        }
-
-        .map-wrapper img {
-            width: 100%;
-            height: auto;
-            border: 2px solid #333;
-            display: block;
-        }
-
-        /* Zones visibles */
-        .zone {
-            position: absolute;
-            opacity: 0.35;
-            cursor: pointer;
-            transition: opacity 0.3s ease;
-            border-radius: 6px;
-        }
-
-        .zone:hover {
-            opacity: 0.6;
-        }
-
-        /* Couleurs des royaumes */
-        .vharkun { background-color: gold; }
-        .cendreval { background-color: darkred; }
-        .voilombre { background-color: teal; }
-        .marches { background-color: green; }
-
-        /* Labels des royaumes */
-        .map-label {
-            position: absolute;
-            background: rgba(10,10,10,0.75);
-            border: 1px solid #cfa85a;
-            color: #cfa85a;
-            padding: 6px 10px;
-            font-size: 14px;
-            font-weight: bold;
-            border-radius: 6px;
-            pointer-events: none;
-            text-shadow: 0 0 6px rgba(207,168,90,0.6);
-        }
-
-        /* Légende */
-        .legend {
-            max-width: 1200px;
-            margin: 20px auto;
-            text-align: left;
-            background: #111;
-            padding: 15px;
-            border: 1px solid #333;
-        }
-    </style>
+    <title>Carte du Monde — Vharkun</title>
+    <meta name="description" content="Explorez la carte interactive de Desolate Lands et accédez aux fiches des quatre royaumes de Vhar’Kûn.">
+    <link rel="stylesheet" href="site.css">
+    <link rel="stylesheet" href="maps.css">
 </head>
-
 <body>
-
-<nav>
-    <a href="index.html">🏠 Accueil</a>
-    <a href="wiki.html">📘 Wiki</a>
-</nav>
-
-<h1>🗺️ Carte du Monde</h1>
-<p class="hint">Cliquez sur une région pour en découvrir l’histoire.</p>
-
-<div class="legend">
-    <h3>📍 Légende des Royaumes</h3>
-    <ul>
-        <li><strong>👑 Royaume de Vharkûn</strong> — La Couronne Brisée</li>
-        <li><strong>🔥 Royaume de Cendreval</strong> — Les Cendres Noires</li>
-        <li><strong>🕯️ Royaume de Voilombre</strong> — L’Ordre du Voile</li>
-        <li><strong>⚒️ Royaume des Marches Libres</strong> — Les Communes Libres</li>
-    </ul>
+<a class="skip-site" href="#contenu">Aller au contenu</a>
+<div class="site-navigation">
+    <a class="site-brand" href="index.html">🜂 Vhar’Kûn</a>
+    <nav class="site-nav site-desktop" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html">Wiki</a>
+        <a href="royaumes.html">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html" aria-current="page">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
+        <a href="staff.html">Staff</a>
+    </nav>
+    <details class="site-mobile">
+        <summary>Menu</summary>
+        <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html">Wiki</a>
+        <a href="royaumes.html">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html" aria-current="page">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
+        <a href="staff.html">Staff</a>
+        </nav>
+    </details>
 </div>
-
-<div class="map-wrapper">
-
-    <!-- Image -->
-    <img src="./images/desolate_map.png" usemap="#vharkunmap" alt="Carte du Monde">
-
-    <!-- Zones visibles -->
-    <a href="royaume-vharkun.html" class="zone vharkun"
-       style="top: 54%; left: 42%; width: 10%; height: 9%;"></a>
-
-    <a href="royaume-cendreval.html" class="zone cendreval"
-       style="top: 20%; left: 65%; width: 16%; height: 12%;"></a>
-
-    <a href="royaume-voilombre.html" class="zone voilombre"
-       style="top: 55%; left: 65%; width: 15%; height: 11%;"></a>
-
-    <a href="royaume-marches-libres.html" class="zone marches"
-       style="top: 80%; left: 60%; width: 20%; height: 15%;"></a>
-
-    <!-- Labels visibles -->
-    <div class="map-label" style="top: 52%; left: 44%;">👑 Vharkûn</div>
-    <div class="map-label" style="top: 18%; left: 68%;">🔥 Cendreval</div>
-    <div class="map-label" style="top: 53%; left: 68%;">🕯️ Voilombre</div>
-    <div class="map-label" style="top: 78%; left: 63%;">⚒️ Marches Libres</div>
-
-    <!-- Image map précise -->
-    <map name="vharkunmap">
-
-        <area shape="poly"
-              coords="941,1061,839,1079,830,1135,939,1208,994,1220,982,1128"
-              href="royaume-vharkun.html"
-              title="Royaume de Vharkûn">
-
-        <area shape="poly"
-              coords="1326,413,1330,606,1582,645,1591,373"
-              href="royaume-cendreval.html"
-              title="Royaume de Cendreval">
-
-        <area shape="poly"
-              coords="1356,1059,1319,1301,1531,1296,1577,1080"
-              href="royaume-voilombre.html"
-              title="Royaume de Voilombre">
-
-        <area shape="poly"
-              coords="1563,1741,1411,1637,1231,1704,1252,1816,1321,1839,1445,1809"
-              href="royaume-marches-libres.html"
-              title="Royaume des Marches Libres">
-
-    </map>
-
-</div>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/image-map-resizer/1.0.10/js/imageMapResizer.min.js"></script>
-<script>
-    imageMapResize();
-</script>
-
+<main class="map-page">
+    <h1 id="contenu" tabindex="-1">🗺️ Carte du Monde</h1>
+    <p class="map-hint">Sélectionnez un royaume pour découvrir son histoire. Les coordonnées sont celles du quadrillage imprimé sur la carte.</p>
+    <div class="map-tools">
+        <a href="carte-territoires.html">Carte des territoires</a>
+        <a href="images/desolate_map.png">Agrandir la carte d’origine</a>
+    </div>
+    <div class="map-legend">
+        <h2>Les quatre royaumes</h2>
+        <ul>
+            <li><a href="royaume-vharkun.html"><span class="map-swatch vharkun" aria-hidden="true"></span><span><strong>Royaume de Vharkûn</strong><small>La Couronne Brisée</small></span></a></li>
+            <li><a href="royaume-cendreval.html"><span class="map-swatch cendreval" aria-hidden="true"></span><span><strong>Royaume de Cendreval</strong><small>Les Cendres Noires</small></span></a></li>
+            <li><a href="royaume-voilombre.html"><span class="map-swatch voilombre" aria-hidden="true"></span><span><strong>Royaume de Voilombre</strong><small>L’Ordre du Voile</small></span></a></li>
+            <li><a href="royaume-marches-libres.html"><span class="map-swatch marches" aria-hidden="true"></span><span><strong>Royaume des Marches Libres</strong><small>Les Communes Libres</small></span></a></li>
+        </ul>
+    </div>
+    <div class="map-picture">
+        <img src="images/desolate_map.png" alt="Carte de Desolate Lands, quadrillage original : lettres A à P, chiffres 1 à 17." width="850" height="850">
+        <a href="royaume-vharkun.html" class="map-zone vharkun" aria-label="Royaume de Vharkûn" style="top:54%;left:42%;width:10%;height:9%"><span>Couronne Brisée</span></a>
+        <a href="royaume-cendreval.html" class="map-zone cendreval" aria-label="Royaume de Cendreval" style="top:20%;left:65%;width:16%;height:12%"><span>Cendreval</span></a>
+        <a href="royaume-voilombre.html" class="map-zone voilombre" aria-label="Royaume de Voilombre" style="top:55%;left:65%;width:15%;height:11%"><span>Voilombre</span></a>
+        <a href="royaume-marches-libres.html" class="map-zone marches" aria-label="Royaume des Marches Libres" style="top:80%;left:60%;width:20%;height:15%"><span>Marches Libres</span></a>
+    </div>
+    <p class="map-note">Les zones colorées sont des repères indicatifs. Les frontières RP sont susceptibles d’évoluer.</p>
+</main>
+<footer class="map-footer">Vharkun © 2025–2026 — Carte du Monde</footer>
 </body>
 </html>

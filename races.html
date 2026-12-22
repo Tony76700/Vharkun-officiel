@@ -68,35 +68,51 @@ h1,h2{
     font-size:14px;
 }
 </style>
+    <meta name="description" content="Découvrez l’humanité, les origines et la diversité des personnages de Vhar’Kûn.">
+    <link rel="stylesheet" href="site.css">
 </head>
 
 <body>
 
-<div class="navbar">
-    <div class="navbar-title">Vharkun</div>
-    <div class="nav-links">
+<a class="skip-site" href="#contenu">Aller au contenu</a>
+<div class="site-navigation">
+    <a class="site-brand" href="index.html">🜂 Vhar’Kûn</a>
+    <nav class="site-nav site-desktop" aria-label="Navigation principale">
         <a href="index.html">Accueil</a>
         <a href="lore.html">Lore</a>
-        <a href="wiki.html">Wiki</a>
+        <a href="wiki.html" class="section-active">Wiki</a>
+        <a href="royaumes.html">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
         <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
         <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
         <a href="staff.html">Staff</a>
-    </div>
-    <div class="hamburger" onclick="toggleMobile()">☰</div>
-</div>
-
-<div id="mobileMenu" class="mobile-menu">
-    <a href="index.html">Accueil</a>
-    <a href="lore.html">Lore</a>
-    <a href="wiki.html">Wiki</a>
-    <a href="classes.html">Classes</a>
-    <a href="rules.html">Règlement</a>
-    <a href="staff.html">Staff</a>
+    </nav>
+    <details class="site-mobile">
+        <summary>Menu</summary>
+        <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html" class="section-active">Wiki</a>
+        <a href="royaumes.html">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
+        <a href="staff.html">Staff</a>
+        </nav>
+    </details>
 </div>
 
 <div class="container">
 
-<h1>L’Humanité de Vharkun</h1>
+<h1 id="contenu" tabindex="-1">L’Humanité de Vharkun</h1>
 
 <div class="section">
 <h2>Une seule race, mille visages</h2>
@@ -144,22 +160,8 @@ La race humaine est volontairement large afin de favoriser un jeu RP profond, po
 </div>
 
 <div class="footer">
-Vharkun © 2025 — Humanité
+Vharkun © 2025–2026 — Humanité
 </div>
-
-<script>
-function toggleMobile(){
-    const menu=document.getElementById('mobileMenu');
-    menu.style.display=(menu.style.display==='block')?'none':'block';
-}
-document.addEventListener('click',function(e){
-    const menu=document.getElementById('mobileMenu');
-    const btn=document.querySelector('.hamburger');
-    if(!menu.contains(e.target)&&!btn.contains(e.target)){
-        menu.style.display='none';
-    }
-});
-</script>
 
 </body>
 </html>

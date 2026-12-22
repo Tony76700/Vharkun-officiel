@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Royaume de Cendreval</title>
 
     <style>
@@ -50,16 +51,57 @@
             text-align: center;
         }
     </style>
+    <meta name="description" content="Découvrez Cendreval, territoire des Cendres Noires, ses forges et sa culture martiale.">
+    <link rel="stylesheet" href="site.css">
+    <link rel="stylesheet" href="portal.css">
 </head>
 
 <body>
 
+<a class="skip-site" href="#contenu">Aller au contenu</a>
+<div class="site-navigation">
+    <a class="site-brand" href="index.html">🜂 Vhar’Kûn</a>
+    <nav class="site-nav site-desktop" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html">Wiki</a>
+        <a href="royaumes.html" class="section-active">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
+        <a href="staff.html">Staff</a>
+    </nav>
+    <details class="site-mobile">
+        <summary>Menu</summary>
+        <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html">Wiki</a>
+        <a href="royaumes.html" class="section-active">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
+        <a href="staff.html">Staff</a>
+        </nav>
+    </details>
+</div>
+
+
 <header>
-    <h1>Royaume de Cendreval</h1>
+    <h1 id="contenu" tabindex="-1">Royaume de Cendreval</h1>
     <p>Terres de feu, de cendres et de forges éternelles</p>
 </header>
 
 <main>
+    <figure class="realm-illustration"><img src="images/cendreval.webp" alt="Forteresse de Cendreval, au pied de la montagne" width="1200" height="675"><figcaption>Illustration cinématographique inspirée du royaume.</figcaption></figure>
 
     <h2>Présentation</h2>
     <p>
@@ -75,6 +117,8 @@
         la discipline et le sacrifice.
     </p>
 
+    <h2>Personnages</h2>
+    <ul><li>Selyra Voss — Représentante des Cendres Noires</li><li>Veyra Khar — Brasier</li><li>Kael Draven — Intendant des Forges</li><li>Raghn Torvek — Capitaine des Lames</li></ul>
     <h2>Mode de vie</h2>
     <p>
         Les habitants de Cendreval vivent autour des forges, des mines et
@@ -82,8 +126,11 @@
         de leur culture.
     </p>
 
+    <p><a href="personnages.html">Consulter le registre des personnages</a></p>
     <div class="nav">
         <p>
+            <a href="royaumes.html">Tous les royaumes</a> |
+            <a href="faction-cendres-noires.html">Découvrir la faction</a> |
             <a href="carte.html">🗺️ Retour à la carte</a> |
             <a href="index.html">🏠 Accueil</a>
         </p>

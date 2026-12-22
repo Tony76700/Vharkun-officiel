@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Royaume de Vharkûn</title>
 
     <style>
@@ -50,16 +51,57 @@
             text-align: center;
         }
     </style>
+    <meta name="description" content="Découvrez le Royaume de Vharkûn, territoire de la Couronne Brisée, sa capitale fortifiée et ses institutions.">
+    <link rel="stylesheet" href="site.css">
+    <link rel="stylesheet" href="portal.css">
 </head>
 
 <body>
 
+<a class="skip-site" href="#contenu">Aller au contenu</a>
+<div class="site-navigation">
+    <a class="site-brand" href="index.html">🜂 Vhar’Kûn</a>
+    <nav class="site-nav site-desktop" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html">Wiki</a>
+        <a href="royaumes.html" class="section-active">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
+        <a href="staff.html">Staff</a>
+    </nav>
+    <details class="site-mobile">
+        <summary>Menu</summary>
+        <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html">Wiki</a>
+        <a href="royaumes.html" class="section-active">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
+        <a href="staff.html">Staff</a>
+        </nav>
+    </details>
+</div>
+
+
 <header>
-    <h1>Royaume de Vharkûn</h1>
+    <h1 id="contenu" tabindex="-1">Royaume de Vharkûn</h1>
     <p>Vestiges d’un trône brisé et d’un pouvoir oublié</p>
 </header>
 
 <main>
+    <figure class="realm-illustration"><img src="images/couronne-brisee.webp" alt="La cité fortifiée de la Couronne Brisée, au bord du lac" width="1200" height="675"><figcaption>Illustration cinématographique inspirée du royaume.</figcaption></figure>
 
     <h2>Présentation</h2>
     <p>
@@ -75,6 +117,14 @@
         soit le prix.
     </p>
 
+    <h2>Institutions et personnages</h2>
+    <p>La cité fortifiée est au cœur de la présence de la Couronne Brisée.</p>
+    <ul>
+        <li>Edran Vaelor — Intendant</li>
+        <li>Darian Holt — Capitaine de la garde</li>
+        <li>Oren Valec — Greffier</li>
+    </ul>
+
     <h2>Mode de vie</h2>
     <p>
         Les habitants vivent parmi les ruines, reconstruisant lentement
@@ -82,8 +132,11 @@
         du passé dominent leur quotidien.
     </p>
 
+    <p><a href="personnages.html">Consulter le registre des personnages</a></p>
     <div class="nav">
         <p>
+            <a href="royaumes.html">Tous les royaumes</a> |
+            <a href="faction-couronne-brisee.html">Découvrir la faction</a> |
             <a href="carte.html">🗺️ Retour à la carte</a> |
             <a href="index.html">🏠 Accueil</a>
         </p>

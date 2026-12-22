@@ -76,35 +76,51 @@ h1,h2,h3{
     font-size:14px;
 }
 </style>
+    <meta name="description" content="Découvrez le fonctionnement des événements scénarisés et des intrigues RP de Vhar’Kûn.">
+    <link rel="stylesheet" href="site.css">
 </head>
 
 <body>
 
-<div class="navbar">
-    <div class="navbar-title">Vharkun</div>
-    <div class="nav-links">
+<a class="skip-site" href="#contenu">Aller au contenu</a>
+<div class="site-navigation">
+    <a class="site-brand" href="index.html">🜂 Vhar’Kûn</a>
+    <nav class="site-nav site-desktop" aria-label="Navigation principale">
         <a href="index.html">Accueil</a>
         <a href="lore.html">Lore</a>
         <a href="wiki.html">Wiki</a>
+        <a href="royaumes.html">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
         <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
         <a href="rules.html">Règlement</a>
+        <a href="events.html" aria-current="page">Événements</a>
         <a href="staff.html">Staff</a>
-    </div>
-    <div class="hamburger" onclick="toggleMobile()">☰</div>
-</div>
-
-<div id="mobileMenu" class="mobile-menu">
-    <a href="index.html">Accueil</a>
-    <a href="lore.html">Lore</a>
-    <a href="wiki.html">Wiki</a>
-    <a href="classes.html">Classes</a>
-    <a href="rules.html">Règlement</a>
-    <a href="staff.html">Staff</a>
+    </nav>
+    <details class="site-mobile">
+        <summary>Menu</summary>
+        <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html">Wiki</a>
+        <a href="royaumes.html">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html" aria-current="page">Événements</a>
+        <a href="staff.html">Staff</a>
+        </nav>
+    </details>
 </div>
 
 <div class="container">
 
-<h1>Événements RP</h1>
+<h1 id="contenu" tabindex="-1">Événements RP</h1>
 
 <div class="section">
 <h2>Philosophie</h2>
@@ -117,7 +133,8 @@ Chaque décision des joueurs peut avoir des conséquences durables.
 </div>
 
 <div class="event">
-<h3>Événement d’ouverture — Les Cendres du Trône</h3>
+<h3>Projet d’événement d’ouverture — Les Cendres du Trône</h3>
+<p><strong>Date non annoncée.</strong> Suivez le <a href="nouveautes.html">journal du serveur</a> et le <a href="https://discord.gg/3BZaq4MCeg">Discord officiel</a> pour les annonces.</p>
 <p>
 Les rumeurs annoncent qu’un symbole royal aurait été retrouvé dans les ruines de l’ancienne capitale.
 </p>
@@ -159,22 +176,8 @@ La victoire n’est jamais garantie et a toujours un coût.
 </div>
 
 <div class="footer">
-Vharkun © 2025 — Événements
+Vharkun © 2025–2026 — Événements
 </div>
-
-<script>
-function toggleMobile(){
-    const menu=document.getElementById('mobileMenu');
-    menu.style.display=(menu.style.display==='block')?'none':'block';
-}
-document.addEventListener('click',function(e){
-    const menu=document.getElementById('mobileMenu');
-    const btn=document.querySelector('.hamburger');
-    if(!menu.contains(e.target)&&!btn.contains(e.target)){
-        menu.style.display='none';
-    }
-});
-</script>
 
 </body>
 </html>

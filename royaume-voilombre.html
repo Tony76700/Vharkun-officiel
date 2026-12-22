@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Royaume de Voilombre</title>
 
     <style>
@@ -50,16 +51,57 @@
             text-align: center;
         }
     </style>
+    <meta name="description" content="Découvrez Voilombre, territoire de l’Ordre du Voile, ses forêts, sanctuaires et gardiens.">
+    <link rel="stylesheet" href="site.css">
+    <link rel="stylesheet" href="portal.css">
 </head>
 
 <body>
 
+<a class="skip-site" href="#contenu">Aller au contenu</a>
+<div class="site-navigation">
+    <a class="site-brand" href="index.html">🜂 Vhar’Kûn</a>
+    <nav class="site-nav site-desktop" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html">Wiki</a>
+        <a href="royaumes.html" class="section-active">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
+        <a href="staff.html">Staff</a>
+    </nav>
+    <details class="site-mobile">
+        <summary>Menu</summary>
+        <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html">Wiki</a>
+        <a href="royaumes.html" class="section-active">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
+        <a href="staff.html">Staff</a>
+        </nav>
+    </details>
+</div>
+
+
 <header>
-    <h1>Royaume de Voilombre</h1>
+    <h1 id="contenu" tabindex="-1">Royaume de Voilombre</h1>
     <p>Forêts obscures et vérités dissimulées</p>
 </header>
 
 <main>
+    <figure class="realm-illustration"><img src="images/voilombre.webp" alt="Sanctuaire de Voilombre dans une jungle brumeuse" width="1200" height="675"><figcaption>Illustration cinématographique inspirée du royaume.</figcaption></figure>
 
     <h2>Présentation</h2>
     <p>
@@ -75,6 +117,15 @@
         l’équilibre… ou le rompre.
     </p>
 
+    <h2>Sanctuaire et personnages</h2>
+    <p>Au milieu de la végétation, les sanctuaires sombres aux ornements dorés abritent les gardiens de Voilombre.</p>
+    <ul>
+        <li>Nysera Vel — Gardienne du Seuil</li>
+        <li>Vaeren Korr — Gardien du Silence</li>
+        <li>Maelyne Sahr — Veilleuse des Murmures</li>
+        <li>Sevrin Oth — Archiviste des Ombres</li>
+    </ul>
+
     <h2>Mode de vie</h2>
     <p>
         Les habitants vivent en communautés discrètes, respectant les rites
@@ -82,8 +133,11 @@
         puissantes que l’acier.
     </p>
 
+    <p><a href="personnages.html">Consulter le registre des personnages</a></p>
     <div class="nav">
         <p>
+            <a href="royaumes.html">Tous les royaumes</a> |
+            <a href="faction-ordre-du-voile.html">Découvrir la faction</a> |
             <a href="carte.html">🗺️ Retour à la carte</a> |
             <a href="index.html">🏠 Accueil</a>
         </p>

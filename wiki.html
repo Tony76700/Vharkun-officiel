@@ -113,39 +113,68 @@ h1{text-align:center;}
     font-size:14px;
 }
 </style>
+    <meta name="description" content="Le wiki officiel de Vhar’Kûn : un guide vers le lore, les classes, les factions, les règles et les systèmes RP.">
+    <link rel="stylesheet" href="site.css">
 </head>
 
 <body>
 
-<!-- NAVBAR -->
-<div class="navbar">
-    <div class="navbar-title">Vharkun</div>
-    <div class="nav-links">
+<a class="skip-site" href="#contenu">Aller au contenu</a>
+<div class="site-navigation">
+    <a class="site-brand" href="index.html">🜂 Vhar’Kûn</a>
+    <nav class="site-nav site-desktop" aria-label="Navigation principale">
         <a href="index.html">Accueil</a>
         <a href="lore.html">Lore</a>
-        <a href="wiki.html">Wiki</a>
+        <a href="wiki.html" aria-current="page">Wiki</a>
+        <a href="royaumes.html">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
         <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
         <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
         <a href="staff.html">Staff</a>
-    </div>
-    <div class="hamburger" onclick="toggleMobile()">☰</div>
-</div>
-
-<div id="mobileMenu" class="mobile-menu">
-    <a href="index.html">Accueil</a>
-    <a href="lore.html">Lore</a>
-    <a href="wiki.html">Wiki</a>
-    <a href="classes.html">Classes</a>
-    <a href="rules.html">Règlement</a>
-    <a href="staff.html">Staff</a>
+    </nav>
+    <details class="site-mobile">
+        <summary>Menu</summary>
+        <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html" aria-current="page">Wiki</a>
+        <a href="royaumes.html">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
+        <a href="staff.html">Staff</a>
+        </nav>
+    </details>
 </div>
 
 <!-- CONTENT -->
 <div class="container">
 
-<h1>Wiki de Vharkun</h1>
+<h1 id="contenu" tabindex="-1">Wiki de Vharkun</h1>
 
 <div class="grid">
+
+<div class="card"><h2>Nouveaux joueurs</h2><p>Votre parcours, votre faction et votre métier.</p><a href="guide.html">Accéder</a></div>
+
+<div class="card"><h2>Les Quatre Serments</h2><p>Le sanctuaire d’arrivée et ses représentants.</p><a href="quatre-serments.html">Accéder</a></div>
+
+<div class="card"><h2>Personnages</h2><p>Le registre public des PNJ identifiés.</p><a href="personnages.html">Accéder</a></div>
+
+<div class="card"><h2>Quêtes et contrats</h2><p>Le parcours actuel et le catalogue prévu.</p><a href="quetes.html">Accéder</a></div>
+
+<div class="card"><h2>Aldren Veyr</h2><p>Le Maître des Serments et son projet interactif.</p><a href="aldren.html">Accéder</a></div>
+
+<div class="card"><h2>Journal du serveur</h2><p>Les étapes de création et les nouveautés.</p><a href="nouveautes.html">Accéder</a></div>
+
+
 
 <div class="card">
 <h2>Univers</h2>
@@ -206,22 +235,8 @@ h1{text-align:center;}
 </div>
 
 <div class="footer">
-Vharkun © 2025 — Wiki officiel
+Vharkun © 2025–2026 — Wiki officiel
 </div>
-
-<script>
-function toggleMobile(){
-    const menu=document.getElementById('mobileMenu');
-    menu.style.display=(menu.style.display==='block')?'none':'block';
-}
-document.addEventListener('click',function(e){
-    const menu=document.getElementById('mobileMenu');
-    const btn=document.querySelector('.hamburger');
-    if(!menu.contains(e.target)&&!btn.contains(e.target)){
-        menu.style.display='none';
-    }
-});
-</script>
 
 </body>
 </html>
