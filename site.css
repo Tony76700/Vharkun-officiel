@@ -69,3 +69,39 @@ a:focus-visible, summary:focus-visible { outline: 2px solid #f6d990; outline-off
     .banner { min-height: 190px !important; }
     .footer-nav a, .nav a { display: inline-block; margin: 6px 4px; }
 }
+
+/* Common navigation and site directory, including the innovation section. */
+.site-navigation { gap:10px 24px; padding-block:14px; }
+.site-navigation .site-brand { letter-spacing:-.02em; }
+.site-navigation .site-nav { gap:3px 4px; }
+.site-navigation .site-nav a { white-space:nowrap; padding:9px 10px; }
+.site-navigation .site-nav .nav-innovation { border:1px solid #735b80; color:#e4c9f1; background:#282032; }
+.site-navigation .site-nav .nav-innovation:hover,
+.site-navigation .site-nav .nav-innovation[aria-current="page"],
+.site-navigation .site-nav .nav-innovation.section-active { background:#433049; color:#ffebff; box-shadow:inset 0 -2px #caa3dc; }
+.realm-footer { background:#111114; color:#b9b3a9; border-top:1px solid #3c352b; font:14px/1.6 Arial,sans-serif; text-align:left; padding:36px 24px 20px; margin-top:32px; }
+.realm-footer-inner { max-width:1144px; margin:0 auto; display:grid; grid-template-columns:1.35fr 1fr 1fr 1fr; gap:28px 40px; }
+.realm-footer-inner > div { min-width:0; }
+.realm-footer .realm-footer-brand > a:first-child { font:bold 24px Georgia,serif; color:#e0bd79; text-decoration:none; }
+.realm-footer h2 { color:#eee0c2; font:700 15px/1.4 Arial,sans-serif; margin:0 0 12px; text-shadow:none; }
+.realm-footer p { margin:12px 0; }
+.realm-footer a { display:block; color:#c9c1b4; text-decoration:none; font-weight:normal; margin:0 0 9px; }
+.realm-footer a:hover { color:#f0d187; text-decoration:underline; }
+.realm-footer .footer-discord { display:inline-block; color:#e1e5ff; background:#30365b; border:1px solid #656c99; padding:8px 12px; border-radius:5px; font-weight:bold; }
+.realm-footer .realm-footer-bottom { max-width:1144px; margin:26px auto 0; border-top:1px solid #353138; padding-top:16px; font-size:12px; color:#a59f96; }
+@media (max-width:1120px) {
+    .site-navigation .site-desktop { display:none; }
+    .site-navigation .site-mobile { display:block; flex:1 1 100%; width:100%; }
+    .site-navigation .site-mobile summary { cursor:pointer; color:var(--site-gold); font-weight:bold; list-style-position:inside; padding:8px 12px; border:1px solid var(--site-border); border-radius:7px; }
+    .site-navigation .site-mobile[open] .site-nav { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:4px; padding-top:8px; }
+    .site-navigation .site-mobile:not([open]) .site-nav { display:none; }
+    .site-navigation .site-mobile .site-nav a { min-height:44px; display:flex; align-items:center; white-space:normal; }
+}
+@media (max-width:760px) {
+    .realm-footer-inner { grid-template-columns:repeat(2,minmax(0,1fr)); gap:26px 20px; }
+}
+@media (max-width:420px) {
+    .realm-footer { padding-inline:16px; }
+    .realm-footer-inner { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:24px 14px; }
+    .realm-footer-brand { grid-column:1/-1; }
+}
