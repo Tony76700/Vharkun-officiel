@@ -83,7 +83,17 @@ a:focus-visible, summary:focus-visible { outline: 2px solid #f6d990; outline-off
 .realm-footer-inner { max-width:1144px; margin:0 auto; display:grid; grid-template-columns:1.35fr 1fr 1fr 1fr; gap:28px 40px; }
 .realm-footer-inner > div { min-width:0; }
 .realm-footer .realm-footer-brand > a:first-child { font:bold 24px Georgia,serif; color:#e0bd79; text-decoration:none; }
-.realm-footer h2 { color:#eee0c2; font:700 15px/1.4 Arial,sans-serif; margin:0 0 12px; text-shadow:none; }
+/* Isolate footer headings from the larger editorial H2 styles in portal.css. */
+.realm-footer .realm-footer-inner h2 {
+    color:#e0bd79;
+    font:700 clamp(1rem,1.6vw,1.25rem)/1.35 Georgia,'Times New Roman',serif;
+    margin:0 0 12px;
+    text-shadow:none;
+    letter-spacing:normal;
+    text-align:left;
+    overflow-wrap:normal;
+    word-break:normal;
+}
 .realm-footer p { margin:12px 0; }
 .realm-footer a { display:block; color:#c9c1b4; text-decoration:none; font-weight:normal; margin:0 0 9px; }
 .realm-footer a:hover { color:#f0d187; text-decoration:underline; }
@@ -104,4 +114,8 @@ a:focus-visible, summary:focus-visible { outline: 2px solid #f6d990; outline-off
     .realm-footer { padding-inline:16px; }
     .realm-footer-inner { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:24px 14px; }
     .realm-footer-brand { grid-column:1/-1; }
+}
+
+@media (max-width:300px) {
+    .realm-footer-inner { grid-template-columns:minmax(0,1fr); }
 }
