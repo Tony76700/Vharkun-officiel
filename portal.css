@@ -77,3 +77,92 @@
   .portal-steps li { grid-template-columns:36px minmax(0,1fr); gap:12px; padding:14px; }
   .portal-steps li::before { width:32px; height:32px; }
 }
+
+/* Innovation editorial: the same dark-fantasy palette, with subtle violet accents. */
+:root { --innovation-violet:#d7b6e8; --innovation-border:#594461; }
+.portal-page .portal-hero { padding:0; }
+.portal-page .portal-hero-inner { padding-block:72px; }
+.portal-page .portal-hero-inner h1 { margin-bottom:.45em; }
+.portal-page .portal-hero-inner > p:not(.portal-kicker) { max-width:630px; }
+.home-innovation { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:0; overflow:hidden; background:radial-gradient(ellipse at top right,#312438 0%,#1b1922 50%,#17151c 100%); border:1px solid var(--innovation-border); border-radius:9px; }
+.home-innovation-art { position:relative; isolation:isolate; min-height:420px; }
+.home-innovation-art img { display:block; width:100%; height:100%; object-fit:cover; object-position:50% 50%; position:absolute; inset:0; z-index:-1; }
+.home-innovation-art:after { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(0deg,#100d17dc 0%,transparent 45%); }
+.art-caption { position:absolute; left:24px; bottom:22px; z-index:1; display:flex; flex-direction:column; color:#fbecd1; }
+.art-caption strong { font:700 clamp(1.35rem,2.1vw,1.85rem) Georgia,serif; }
+.art-caption span { color:#d5c7b9; font-size:.85rem; }
+.home-innovation-copy { padding:clamp(24px,3.8vw,48px); align-self:center; min-width:0; }
+.home-innovation-copy .portal-kicker,.innovation-hero-copy .portal-kicker,.innovation-example .portal-kicker,.news-feature .portal-kicker,.wiki-innovation .portal-kicker { color:var(--innovation-violet); }
+.home-innovation-copy h2 { color:#fae3b2; font-size:clamp(1.65rem,3vw,2.6rem); line-height:1.18; }
+.innovation-mini { display:flex; flex-wrap:wrap; gap:6px 12px; padding:0; margin:18px 0; list-style:none; color:#e1d3eb; font-size:.83rem; }
+.innovation-mini li { border-left:2px solid #c8a9dd; padding:2px 0 2px 9px; }
+.innovation-state { display:flex; align-items:baseline; gap:9px; color:#e7ca83; font-size:.88rem; font-weight:700; }
+.state-dot { display:inline-block; border-radius:50%; width:9px; height:9px; flex:0 0 9px; background:#e9c57e; align-self:center; }
+.home-innovation-copy .portal-btn.primary { background:#dfbd7b; }
+.innovation-hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:34px; padding:16px 0 42px; margin-bottom:44px; border-bottom:1px solid var(--portal-rule); }
+.innovation-hero-copy h1 { font-size:clamp(2.5rem,5vw,4.2rem); margin:0 0 18px; color:#f1d39a; }
+.innovation-lead { font:400 clamp(1.2rem,2vw,1.55rem)/1.4 Georgia,serif; color:#f2e5d1; }
+.innovation-hero-copy > p:not(.portal-kicker):not(.innovation-lead):not(.innovation-state) { color:var(--portal-muted); }
+.innovation-hero-art { position:relative; margin:0; min-width:0; background:#1b1920; border:1px solid #65513c; border-radius:8px; overflow:hidden; }
+.innovation-hero-art img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; object-position:50% 50%; }
+.innovation-hero-art figcaption { padding:10px 14px; color:var(--portal-muted); font-size:.78rem; }
+.innovation-powers .portal-card { border-top:2px solid #876a97; }
+.innovation-powers .portal-card-body { display:flex; flex-direction:column; height:100%; }
+.innovation-powers .portal-card-body p.portal-status { margin-top:auto; }
+.innovation-example { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:38px; align-items:center; padding:30px 0; border-block:1px solid var(--portal-rule); }
+.left-caption { text-align:left; }
+.dialogue-scene { background:#18161d; border:1px solid #55445d; border-radius:9px; overflow:hidden; padding:0 20px 20px; }
+.dialogue-title { display:flex; flex-direction:column; padding:15px 20px; margin:0 -20px 18px; border-bottom:1px solid #55445d; background:#231e2b; color:#d2c2d7; font-size:.8rem; }
+.dialogue-title strong { font:700 1.3rem Georgia,serif; color:#f1d39a; }
+.dialogue-line { width:92%; padding:13px 15px; background:#252229; border:1px solid #433c48; border-radius:8px; margin-bottom:13px; }
+.dialogue-line span { color:#d7c9d8; font-size:.75rem; font-weight:bold; }
+.dialogue-line p { margin:5px 0 0; line-height:1.55; }
+.dialogue-line.player { margin-left:auto; }
+.dialogue-line.npc { background:#302438; border-color:#61486b; }
+.dialogue-line.npc span { color:#e7c2ef; }
+.dialogue-line:last-child { margin-bottom:0; }
+.innovation-roadmap { list-style:none; margin:0; padding:0; }
+.innovation-roadmap li { display:grid; grid-template-columns:44px minmax(0,1fr); gap:18px; position:relative; padding:0 0 22px; }
+.innovation-roadmap li:not(:last-child):before { content:""; position:absolute; left:20px; width:1px; background:#605268; top:43px; bottom:0; }
+.roadmap-marker { display:grid; place-items:center; width:42px; height:42px; border:1px solid #675a70; border-radius:50%; color:#baa0cc; font-size:1.2rem; background:#211c27; }
+.roadmap-done .roadmap-marker { color:#c6dfa7; border-color:#546644; background:#202820; }
+.roadmap-next .roadmap-marker { color:#f0cd83; border-color:#826b46; background:#30281d; }
+.innovation-roadmap li > div { border:1px solid #3d3544; background:#1a181e; border-radius:6px; padding:16px 18px; }
+.innovation-roadmap li h3 { margin:0 0 6px; }
+.innovation-roadmap li p { margin:0 0 8px; }
+.portal-status.future { color:#ccbad4; }
+.innovation-principles { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:36px; align-items:start; }
+.innovation-faq { border-bottom:1px solid #433b46; padding:12px 0; }
+.innovation-faq summary { cursor:pointer; color:#ece0db; font-weight:700; padding:2px 0; }
+.innovation-faq p { color:var(--portal-muted); margin:10px 0 3px; }
+.innovation-end { border:1px solid #6c5735; background:linear-gradient(120deg,#302619,#1c1a1b 80%); padding:26px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; border-radius:8px; }
+.innovation-end h2 { margin:0 0 7px; }
+.innovation-end p { margin:0; }
+.news-feature,.wiki-innovation { padding:24px; border:1px solid var(--innovation-border); border-radius:9px; background:linear-gradient(108deg,#2c2135,#191820); margin-bottom:24px; color:#e4e1da; }
+.news-feature h2,.wiki-innovation h2 { color:#f1d39a; text-shadow:none; }
+.wiki-innovation { margin-top:30px; }
+@media (max-width:850px) {
+    .home-innovation, .innovation-hero, .innovation-example, .innovation-principles { grid-template-columns:minmax(0,1fr); gap:22px; }
+    .home-innovation { gap:0; }
+    .home-innovation-art { min-height:0; aspect-ratio:16/9; }
+    .home-innovation-copy { padding:24px; }
+    .innovation-hero { padding-top:0; margin-bottom:32px; padding-bottom:30px; }
+    .innovation-hero-art img { aspect-ratio:16/9; }
+    .innovation-example { gap:21px; }
+}
+@media (max-width:600px) {
+    .portal-page .portal-hero { padding:0!important; min-height:460px; }
+    .portal-page .portal-hero-inner { padding:70px 16px 36px; }
+    .portal-page .portal-hero h1 { font-size:clamp(2.25rem,10vw,3rem)!important; }
+    .portal-page .portal-shell { padding-inline:16px!important; }
+    .portal-page .portal-actions { align-items:stretch; }
+    .portal-page .portal-actions .portal-btn { max-width:100%; }
+    .innovation-hero-copy h1 { font-size:clamp(2.35rem,10vw,3.2rem); }
+    .innovation-roadmap li { grid-template-columns:34px minmax(0,1fr); gap:10px; }
+    .roadmap-marker { width:32px; height:32px; font-size:1rem; }
+    .innovation-roadmap li:not(:last-child):before { left:15px; top:32px; }
+    .innovation-roadmap li > div { padding:13px; }
+    .innovation-end,.news-feature,.wiki-innovation { padding:19px; }
+    .dialogue-line { width:100%; }
+    .art-caption { left:17px; bottom:14px; }
+}
