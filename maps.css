@@ -1,0 +1,34 @@
+body { font-family: Arial, sans-serif; background: #0d0d0d; color: #e0e0e0; line-height: 1.6; }
+.map-page { max-width: 1200px; margin: auto; padding: 24px 16px 40px; }
+.map-page h1 { margin: 0 0 8px; text-align: center; color: #d0b26b; font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.map-hint, .map-note { text-align: center; color: #bfb9ac; }
+.map-tools { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
+.map-tools a { color: #e2c47c; padding: 8px 14px; border: 1px solid #574c34; border-radius: 6px; text-decoration: none; }
+.map-tools a:hover { background: #282216; }
+.map-legend { background: #151515; border: 1px solid #403a30; border-radius: 9px; padding: 14px; margin: 18px 0; }
+.map-legend h2 { font-size: 1.1rem; color: #d0b26b; margin: 0 0 12px; }
+.map-legend ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 0; margin: 0; list-style: none; }
+.map-legend a { color: #e0e0e0; text-decoration: none; display: flex; align-items: center; gap: 10px; padding: 10px; background: #1d1c1a; border-radius: 5px; min-height: 58px; }
+.map-legend a:hover { background: #30291a; }
+.map-legend small { display: block; color: #bfb9ac; }
+.map-swatch { flex: 0 0 18px; height: 18px; border-radius: 4px; background: var(--zone-border); border: 1px solid rgba(255,255,255,.55); }
+.vharkun { --zone-fill: rgba(26,88,182,.41); --zone-border: #6fa7fa; }
+.cendreval { --zone-fill: rgba(153,26,34,.43); --zone-border: #f07772; }
+.voilombre { --zone-fill: rgba(36,124,66,.42); --zone-border: #72c785; }
+.marches { --zone-fill: rgba(197,143,40,.43); --zone-border: #f4cb70; }
+.map-picture { position: relative; border: 1px solid #54483a; }
+.map-picture img { width: 100%; height: auto; display: block; }
+.map-zone { position: absolute; display: block; background: var(--zone-fill); border: 2px solid var(--zone-border); border-radius: 4px; }
+.map-zone:hover, .map-zone:focus-visible { filter: brightness(1.4); background: var(--zone-fill); outline: 2px solid #fff; outline-offset: 2px; }
+.map-zone span {
+    display: block; position: absolute; left: 50%; bottom: calc(100% + 3px);
+    transform: translateX(-50%); white-space: nowrap; padding: 3px 7px; color: #f5e1af;
+    font-weight: 700; font-size: clamp(10px, 1.1vw, 14px); background: #1a1713;
+    border: 1px solid var(--zone-border); border-radius: 4px; pointer-events: none;
+}
+.map-footer { padding: 20px; text-align: center; color: #aaa; border-top: 1px solid #38322b; }
+@media (max-width: 600px) {
+    .map-legend ul { grid-template-columns: 1fr; }
+    .map-zone { border-width: 1px; }
+    .map-zone span { display: none; }
+}

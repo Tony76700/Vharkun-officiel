@@ -118,42 +118,52 @@ h1,h2{
     .hamburger{display:block;}
 }
 </style>
+    <meta name="description" content="Rencontrez les différents rôles de l’équipe Vhar’Kûn et retrouvez le lien du Discord officiel.">
+    <link rel="stylesheet" href="site.css">
 </head>
 
 <body>
 
-<!-- NAVBAR -->
-<div class="navbar">
-    <div class="navbar-title">Vharkun</div>
-
-    <div class="nav-links">
-        <a href="index.html">🏠 Accueil</a>
-        <a href="lore.html">📜 Lore</a>
-        <a href="wiki.html">📘 Wiki</a>
-        <a href="classes.html">⚔️ Classes</a>
-        <a href="rules.html">📖 Règlement</a>
-        <a href="events.html">🎭 Événements</a>
-        <a href="staff.html">🛡️ Staff</a>
-    </div>
-
-    <div class="hamburger" onclick="toggleMenu()">☰</div>
-</div>
-
-<!-- MOBILE MENU -->
-<div id="mobileMenu" class="mobile-menu">
-    <a href="index.html">🏠 Accueil</a>
-    <a href="lore.html">📜 Lore</a>
-    <a href="wiki.html">📘 Wiki</a>
-    <a href="classes.html">⚔️ Classes</a>
-    <a href="rules.html">📖 Règlement</a>
-    <a href="events.html">🎭 Événements</a>
-    <a href="staff.html">🛡️ Staff</a>
+<a class="skip-site" href="#contenu">Aller au contenu</a>
+<div class="site-navigation">
+    <a class="site-brand" href="index.html">🜂 Vhar’Kûn</a>
+    <nav class="site-nav site-desktop" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html">Wiki</a>
+        <a href="royaumes.html">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
+        <a href="staff.html" aria-current="page">Staff</a>
+    </nav>
+    <details class="site-mobile">
+        <summary>Menu</summary>
+        <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="lore.html">Lore</a>
+        <a href="wiki.html">Wiki</a>
+        <a href="royaumes.html">Royaumes</a>
+        <a href="factions.html">Factions</a>
+        <a href="carte.html">Carte</a>
+        <a href="carte-territoires.html">Territoires</a>
+        <a href="classes.html">Classes</a>
+        <a href="politics.html">Politique</a>
+        <a href="rules.html">Règlement</a>
+        <a href="events.html">Événements</a>
+        <a href="staff.html" aria-current="page">Staff</a>
+        </nav>
+    </details>
 </div>
 
 <!-- CONTENT -->
 <div class="container">
 
-<h1>🛡️ Le Staff de Vharkun</h1>
+<h1 id="contenu" tabindex="-1">🛡️ Le Staff de Vharkun</h1>
 
 <div class="section">
 <p>
@@ -213,7 +223,7 @@ Le staff est recruté selon l’implication, la maturité et la qualité RP.
 
 <a class="discord-btn"
    href="https://discord.gg/3BZaq4MCeg"
-   target="_blank">
+   target="_blank" rel="noopener noreferrer">
    💬 Rejoindre le Discord de Vharkun
 </a>
 </div>
@@ -221,22 +231,8 @@ Le staff est recruté selon l’implication, la maturité et la qualité RP.
 </div>
 
 <div class="footer">
-Vharkun © 2025 — Staff
+Vharkun © 2025–2026 — Staff
 </div>
-
-<script>
-function toggleMenu(){
-    const menu=document.getElementById("mobileMenu");
-    menu.style.display=(menu.style.display==="flex")?"none":"flex";
-}
-document.addEventListener("click",function(e){
-    const menu=document.getElementById("mobileMenu");
-    const burger=document.querySelector(".hamburger");
-    if(menu.style.display==="flex"&&!menu.contains(e.target)&&!burger.contains(e.target)){
-        menu.style.display="none";
-    }
-});
-</script>
 
 </body>
 </html>
