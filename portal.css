@@ -1,0 +1,79 @@
+/* Editorial layout for the Vhar’Kûn player portal. */
+:root { --portal-bg:#101014; --portal-panel:#19191d; --portal-text:#e4e1da; --portal-muted:#b8b2a7; --portal-gold:#e0bd79; --portal-rule:#3c352b; }
+.portal-page { background:var(--portal-bg); color:var(--portal-text); font:16px/1.65 Arial,sans-serif; margin:0; }
+.portal-page a { color:var(--portal-gold); }
+.portal-page h1,.portal-page h2,.portal-page h3 { font-family:Georgia,'Times New Roman',serif; line-height:1.16; color:var(--portal-gold); margin:0 0 .65em; }
+.portal-page h1 { font-size:clamp(2.2rem,5.25vw,4.7rem); letter-spacing:-.03em; }
+.portal-page h2 { font-size:clamp(1.65rem,3vw,2.4rem); }
+.portal-page h3 { font-size:1.35rem; }
+.portal-page p { margin:0 0 1em; }
+.portal-shell { max-width:1200px; margin:auto; padding:42px 28px 64px; }
+.portal-intro { max-width:780px; margin-bottom:35px; }
+.portal-intro p { font-size:1.1rem; color:var(--portal-muted); }
+.portal-hero { position:relative; isolation:isolate; display:grid; align-items:end; min-height:560px; overflow:hidden; background:#262520; border-bottom:1px solid var(--portal-rule); }
+.portal-hero img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:-2; }
+.portal-hero:after { content:''; position:absolute; inset:0; background:linear-gradient(90deg,rgba(8,8,11,.9),rgba(8,8,11,.62) 45%,rgba(8,8,11,.14)),linear-gradient(0deg,rgba(8,8,11,.7),transparent 60%); z-index:-1; }
+.portal-hero-inner { width:100%; max-width:1200px; margin:auto; padding:90px 28px; }
+.portal-hero-inner > * { max-width:650px; }
+.portal-hero p { font-size:clamp(1rem,2vw,1.25rem); color:#f1ece2; max-width:590px; }
+.portal-kicker { font-size:.8rem; letter-spacing:.14em; color:var(--portal-gold); text-transform:uppercase; font-weight:bold; }
+.portal-section { margin:0 0 54px; }
+.portal-section:last-child { margin-bottom:0; }
+.portal-section-heading { display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:5px 16px; }
+.portal-section-heading h2 { margin-bottom:16px; }
+.portal-actions { display:flex; gap:10px 12px; align-items:center; flex-wrap:wrap; }
+.portal-btn { display:inline-flex; min-height:46px; align-items:center; justify-content:center; text-decoration:none; padding:10px 17px; border:1px solid #82704c; border-radius:5px; background:#242018; color:#f3d9a1 !important; font-weight:700; line-height:1.35; }
+.portal-btn:hover { background:#423321; }
+.portal-btn.primary { background:#dfbd7b; color:#17130d !important; border-color:#dfbd7b; }
+.portal-btn.primary:hover { background:#efd49c; }
+.portal-btn.discord { background:#4653ba; border-color:#8290ff; color:white !important; }
+.portal-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr)); gap:18px; }
+.portal-grid.two { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.portal-grid.four { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.portal-card { border:1px solid var(--portal-rule); border-radius:9px; background:var(--portal-panel); overflow:hidden; min-width:0; }
+.portal-card > img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; }
+.portal-card-body { padding:20px; }
+.portal-card-body p:last-child { margin-bottom:0; }
+.portal-card a { color:var(--portal-gold); font-weight:700; text-underline-offset:3px; }
+.portal-card h3 { margin-bottom:.45em; }
+.portal-card .portal-kicker { font-size:.72rem; color:#bdb5a8; letter-spacing:.09em; }
+.realm-card { border-top:3px solid var(--realm-accent,#bc9c60); }
+.realm-card h3 { color:var(--realm-accent,#e0bd79); }
+.realm-card p { color:var(--portal-muted); }
+.portal-feature { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); align-items:center; gap:30px; border:1px solid var(--portal-rule); border-radius:10px; overflow:hidden; background:var(--portal-panel); }
+.portal-feature img { width:100%; height:100%; min-height:260px; object-fit:cover; display:block; }
+.portal-feature-copy { padding:26px 26px 26px 0; }
+.portal-note { border-left:3px solid var(--portal-gold); background:#211e18; padding:16px 20px; margin:20px 0; color:var(--portal-text); }
+.portal-note p:last-child { margin:0; }
+.portal-status { color:#bfc7a4; font-weight:700; font-size:.88rem; }
+.portal-status.pending { color:#e7ca83; }
+.portal-steps { list-style:none; padding:0; margin:0; counter-reset:step; display:grid; gap:12px; }
+.portal-steps li { counter-increment:step; display:grid; grid-template-columns:44px minmax(0,1fr); align-items:start; gap:16px; padding:17px 19px; background:var(--portal-panel); border:1px solid var(--portal-rule); border-radius:7px; }
+.portal-steps li::before { content:counter(step); display:grid; place-items:center; width:38px; height:38px; border:1px solid #776443; border-radius:50%; color:var(--portal-gold); font:700 1.15rem Georgia,serif; }
+.portal-steps h3 { margin:0 0 5px; }
+.portal-steps p { margin:0; }
+.portal-stat { display:block; font:700 2rem Georgia,serif; color:var(--portal-gold); }
+.portal-records { margin:0; }
+.portal-records dt { font-weight:700; color:#eee0c2; margin-top:.8em; }
+.portal-records dt:first-child { margin-top:0; }
+.portal-records dd { margin:0; color:var(--portal-muted); }
+.portal-footer { border-top:1px solid var(--portal-rule); padding:24px 20px; text-align:center; color:var(--portal-muted); font-size:.875rem; }
+.portal-footer a { color:var(--portal-gold); }
+.portal-caption { font-size:.8rem; color:var(--portal-muted); text-align:center; margin:6px 0 0 !important; }
+.realm-illustration { margin:0 0 26px; }
+.realm-illustration img { display:block; width:100%; height:auto; border-radius:8px; border:1px solid #514333; }
+.realm-illustration figcaption { color:#b8b2a7; font-size:.85rem; text-align:center; margin-top:8px; }
+@media (max-width:980px) { .portal-grid.four { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:640px) {
+  .portal-shell { padding:28px 16px 42px; }
+  .portal-hero { min-height:480px; }
+  .portal-hero-inner { padding:72px 16px 38px; }
+  .portal-hero:after { background:linear-gradient(0deg,rgba(8,8,11,.94),rgba(8,8,11,.62) 50%,rgba(8,8,11,.2)); }
+  .portal-section { margin-bottom:36px; }
+  .portal-grid.two,.portal-grid.four,.portal-feature { grid-template-columns:minmax(0,1fr); }
+  .portal-feature img { min-height:0; aspect-ratio:16/9; }
+  .portal-feature-copy { padding:0 20px 20px; }
+  .portal-card-body { padding:17px; }
+  .portal-steps li { grid-template-columns:36px minmax(0,1fr); gap:12px; padding:14px; }
+  .portal-steps li::before { width:32px; height:32px; }
+}

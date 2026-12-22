@@ -1,141 +1,14 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vharkun — Royaume Brisé RP vocal</title>
-
-<style>
-body{
-    margin:0;
-    font-family:Arial, sans-serif;
-    background:#0b0b0b;
-    color:#d8d8d8;
-}
-
-/* ===== NAVBAR ===== */
-.navbar{
-    background:#121212;
-    padding:15px 20px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    border-bottom:2px solid #444;
-    position:sticky;
-    top:0;
-    z-index:1000;
-}
-
-.navbar-title{
-    color:#d0b26b;
-    font-size:22px;
-    font-weight:bold;
-}
-
-.nav-links{
-    display:flex;
-    gap:18px;
-}
-
-.nav-links a,
-.mobile-menu a{
-    color:#d8d8d8;
-    text-decoration:none;
-    font-weight:bold;
-}
-
-.nav-links a:hover,
-.mobile-menu a:hover{
-    color:#d0b26b;
-}
-
-.hamburger{
-    display:none;
-    font-size:28px;
-    cursor:pointer;
-}
-
-/* ===== MOBILE MENU ===== */
-.mobile-menu{
-    display:none;
-    flex-direction:column;
-    background:#121212;
-    padding:15px 20px;
-    border-bottom:2px solid #444;
-}
-
-.mobile-menu a{
-    padding:12px 0;
-    border-bottom:1px solid #333;
-}
-
-/* ===== BANNER ===== */
-.banner{
-    background:url("banner.jpg") center/cover no-repeat;
-    min-height:320px;
-}
-
-/* ===== CONTENT ===== */
-.container{
-    max-width:1100px;
-    margin:auto;
-    padding:40px 20px;
-    line-height:1.8;
-}
-
-.section{
-    margin-bottom:55px;
-}
-
-.section h2{
-    color:#d0b26b;
-    margin-bottom:15px;
-    text-shadow:0 0 6px rgba(208,178,107,0.4);
-}
-
-.section-box{
-    background:#141414;
-    border:1px solid #333;
-    border-radius:14px;
-    padding:25px;
-}
-
-.button{
-    display:inline-block;
-    margin:12px 12px 0 0;
-    padding:12px 20px;
-    background:#1a1a1a;
-    border:1px solid #444;
-    border-radius:10px;
-    color:#d0b26b;
-    text-decoration:none;
-    font-weight:bold;
-}
-.button:hover{
-    background:#222;
-}
-
-/* ===== FOOTER ===== */
-.footer{
-    text-align:center;
-    padding:25px;
-    color:#777;
-    font-size:14px;
-    border-top:1px solid #333;
-}
-
-/* ===== RESPONSIVE ===== */
-@media(max-width:900px){
-    .nav-links{display:none;}
-    .hamburger{display:block;}
-}
-</style>
-    <meta name="description" content="Découvrez Vhar’Kûn, serveur Conan Exiles RP vocal dark fantasy sur Desolate Lands : quatre royaumes, factions, lore et aventures.">
-    <link rel="stylesheet" href="site.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Royaume Brisé — Vhar’Kûn</title>
+<meta name="description" content="Serveur Conan Exiles Enhanced RP vocal : quatre royaumes, métiers, quêtes, économie et une aventure façonnée par les joueurs.">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="portal.css">
 </head>
-
-<body>
-
+<body class="portal-page">
 <a class="skip-site" href="#contenu">Aller au contenu</a>
 <div class="site-navigation">
     <a class="site-brand" href="index.html">🜂 Vhar’Kûn</a>
@@ -171,73 +44,15 @@ body{
         </nav>
     </details>
 </div>
-
-<!-- BANNER -->
-<div class="banner"></div>
-
-<!-- CONTENT -->
-<div class="container">
-
-<h1 id="contenu" tabindex="-1" style="color:#d0b26b; text-align:center; margin-bottom:45px;">
-⚔️ Vharkun — Le Royaume Brisé
-       RP Vocal
-</h1>
-
-<div class="section">
-<h2>🌑 Bienvenue</h2>
-<p>
-Vharkun est un serveur Conan Exiles RP vocal dark fantasy se déroulant dans un royaume humain
-en ruine, ravagé par la guerre, la corruption et l’ambition.
-</p>
-<a class="button discord-entry" href="https://discord.gg/3BZaq4MCeg">Rejoindre le Discord</a>
-</div>
-
-<div class="section">
-<h2>🌍 Un monde vivant</h2>
-<p>
-Aucune destinée n’est écrite.  
-Les décisions des joueurs façonnent la politique, les conflits
-et l’avenir du trône.
-</p>
-</div>
-
-<div class="section">
-<h2>🧭 Royaumes & Territoires</h2>
-<div class="section-box">
-<p>
-Le royaume est divisé en territoires disputés, chacun sous l’influence
-d’une faction. Les frontières évoluent selon les guerres, alliances
-et intrigues RP.
-</p>
-<a class="button" href="carte-territoires.html">🧭 Carte des territoires</a>
-<a class="button" href="royaumes.html">🏰 Royaumes</a>
-</div>
-</div>
-
-<div class="section">
-<h2>⚖️ Bonus & Malus RP</h2>
-<div class="section-box">
-<p>
-Chaque territoire confère des avantages et des contraintes RP :
-ressources, corruption, lois locales, climat politique.
-</p>
-<a class="button" href="royaumes.html">📜 Consulter les effets</a>
-</div>
-</div>
-
-<div class="section">
-<h2>🔥 Un RP exigeant</h2>
-<p>
-Systèmes de corruption, luttes de pouvoir, factions rivales,
-événements scénarisés et conséquences durables.
-</p>
-</div>
-
-</div>
-
-<div class="footer">
-🜂 Vharkun © 2025–2026 — Tous droits réservés
-</div>
-
+<header class="portal-hero">
+<img src="images/hall-exterieur.webp" alt="Illustration cinématographique du sanctuaire des Quatre Serments" width="1440" height="810" fetchpriority="high">
+<div class="portal-hero-inner"><p class="portal-kicker">Conan Exiles Enhanced · RP vocal</p><h1 id="contenu" tabindex="-1">Vhar’Kûn<br>Le Royaume Brisé</h1><p>Un monde dark fantasy façonné par les serments, les rivalités et les choix de ses habitants. Aucune destinée n’est écrite.</p><div class="portal-actions"><a class="portal-btn primary" href="guide.html">Commencer l’aventure</a><a class="portal-btn discord" href="https://discord.gg/3BZaq4MCeg">Rejoindre le Discord</a></div></div></header>
+<main class="portal-shell">
+<section class="portal-section"><div class="portal-section-heading"><h2>Les quatre royaumes</h2><a href="carte-territoires.html">Explorer les territoires</a></div><div class="portal-grid four"><article class="portal-card realm-card" style="--realm-accent:#9fbbf1"><img src="images/couronne-brisee.webp" alt="La cité fortifiée de la Couronne Brisée, au bord du lac" width="1200" height="675" loading="lazy"><div class="portal-card-body"><p class="portal-kicker">La Couronne Brisée</p><h3>Royaume de Vhar’Kûn</h3><p>Honneur, justice et devoir.</p><a href="royaume-vharkun.html">Découvrir le royaume</a></div></article><article class="portal-card realm-card" style="--realm-accent:#f1a08e"><img src="images/cendreval.webp" alt="Forteresse de Cendreval, au pied de la montagne" width="1200" height="675" loading="lazy"><div class="portal-card-body"><p class="portal-kicker">Les Cendres Noires</p><h3>Cendreval</h3><p>Force, feu et acier.</p><a href="royaume-cendreval.html">Découvrir le royaume</a></div></article><article class="portal-card realm-card" style="--realm-accent:#9bd7a9"><img src="images/voilombre.webp" alt="Sanctuaire de Voilombre dans une jungle brumeuse" width="1200" height="675" loading="lazy"><div class="portal-card-body"><p class="portal-kicker">L’Ordre du Voile</p><h3>Voilombre</h3><p>Mystères, savoir et silence.</p><a href="royaume-voilombre.html">Découvrir le royaume</a></div></article><article class="portal-card realm-card" style="--realm-accent:#e8c67b"><img src="images/marches-libres.webp" alt="La cité ocre des Marches Libres dans les montagnes désertiques" width="1200" height="675" loading="lazy"><div class="portal-card-body"><p class="portal-kicker">Les Communes Libres</p><h3>Marches Libres</h3><p>Liberté, commerce et solidarité.</p><a href="royaume-marches-libres.html">Découvrir le royaume</a></div></article></div><p class="portal-caption">Illustrations cinématographiques inspirées des constructions du serveur.</p></section>
+<section class="portal-section"><div class="portal-section-heading"><h2>Le premier serment</h2></div><div class="portal-feature"><img src="images/hall-interieur.webp" alt="Aldren Veyr au sein de la Salle des Quatre Serments" width="1440" height="810" loading="lazy"><div class="portal-feature-copy"><h3>La Salle des Quatre Serments</h3><p>Tout commence au sanctuaire. Rencontrez Aldren Veyr, découvrez les quatre factions, choisissez votre métier et rejoignez votre territoire.</p><div class="portal-actions"><a class="portal-btn " href="quatre-serments.html">Découvrir le sanctuaire</a><a class="portal-btn " href="personnages.html">Rencontrer les PNJ</a></div></div></div></section>
+<section class="portal-section"><div class="portal-section-heading"><h2>Vivre dans le royaume</h2></div><div class="portal-grid"><article class="portal-card"><div class="portal-card-body"><h3>Quêtes et contrats</h3><p>Des aventures principales, des histoires secondaires et des missions de faction, conçues pour faire vivre le lore.</p><a href="quetes.html">Comprendre les quêtes</a></div></article><article class="portal-card"><div class="portal-card-body"><h3>Économie et métiers</h3><p>Échangez des ressources, exercez un métier et faites circuler les pièces de bronze.</p><a href="economy.html">Découvrir l’économie</a></div></article><article class="portal-card"><div class="portal-card-body"><h3>Aldren Veyr</h3><p>Le Maître des Serments et notre projet de personnage interactif doté d’une mémoire.</p><a href="aldren.html">Découvrir Aldren</a></div></article></div></section>
+<section class="portal-section"><div class="portal-section-heading"><h2>Les nouvelles de Vhar’Kûn</h2></div><div class="portal-grid two"><article class="portal-card"><div class="portal-card-body"><h3>Événements RP</h3><p>Intrigues, crises et choix qui façonnent le monde.</p><a href="events.html">Consulter les événements</a></div></article><article class="portal-card"><div class="portal-card-body"><h3>Journal du serveur</h3><p>Suivez la construction des royaumes, la préparation des missions et les nouveautés.</p><a href="nouveautes.html">Lire les nouveautés</a></div></article></div></section>
+</main>
+<footer class="portal-footer">Vhar’Kûn © 2025–2026 — <a href="wiki.html">Wiki officiel</a> · <a href="rules.html">Règlement</a> · <a href="staff.html">Contact</a></footer>
 </body>
 </html>
