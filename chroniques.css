@@ -1,0 +1,56 @@
+/* Vhar'Kûn — pages of the public archives and development diary. */
+.chronicles-shell{max-width:1120px}
+.chronicles-hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);background:#201c18;border:1px solid var(--portal-rule);border-radius:10px;overflow:hidden;min-height:290px}
+.chronicles-hero-copy{align-self:center;padding:clamp(24px,4vw,47px)}
+.chronicles-hero h1{font-size:clamp(2.3rem,4.7vw,4rem);line-height:1.04;letter-spacing:-.03em}
+.chronicles-hero-copy>p:not(.portal-kicker){color:#d5c6ae}
+.chronicles-hero img{width:100%;height:100%;min-height:290px;object-fit:cover;display:block}
+.chronicles-hero .chronicle-date{font-size:.87rem;font-weight:bold;color:#d7b87e;margin:20px 0 0}
+.chronicles-jump{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:22px 0 40px;padding:0;border:0;background:transparent}
+.chronicles-jump a{min-height:44px;display:inline-flex;align-items:center;padding:9px 16px;border:1px solid #62523c;background:#211e19;border-radius:5px;text-decoration:none;font-size:.92rem;font-weight:700}
+.chronicles-jump a:hover{background:#403528;color:#ffe1a3}
+.chronicles-section{margin:0 0 48px;scroll-margin-top:24px}
+.chronicles-section>header{max-width:760px;margin:0 0 19px}
+.chronicles-section>header h2{margin-bottom:8px}
+.chronicles-section>header p{color:var(--portal-muted)}
+.chronicles-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-bottom:16px}
+.chronicle-entry{padding:21px;border:1px solid var(--portal-rule);border-radius:7px;background:var(--portal-panel);min-width:0}
+.chronicle-entry h3{margin:0 0 10px;color:#edcf96}
+.chronicle-entry p{margin:0 0 11px;color:#d4cec4}
+.chronicle-entry p:last-child{margin:0}
+.chronicle-entry a,.chronicle-realm a{font-weight:bold;font-size:.9rem;text-underline-offset:3px}
+.chronicle-entry .chronicle-tag{font-size:.76rem;line-height:1.5;color:#d7bb8c;font-weight:700;margin-bottom:9px}
+.chronicles-timeline{border-left:2px solid #625039;list-style:none;padding:0 0 0 23px;margin:18px 0 20px}
+.chronicles-timeline li{position:relative;padding:0 0 16px 5px}
+.chronicles-timeline li:not(:last-child){border-bottom:1px solid var(--portal-rule);margin-bottom:16px}
+.chronicles-timeline li:before{content:"";position:absolute;left:-30px;top:7px;width:10px;height:10px;border-radius:50%;background:#c9a56d;border:2px solid #101014}
+.chronicles-timeline h3{margin:0 0 6px}
+.chronicles-timeline p{max-width:850px;margin:0;color:#d5d0c6}
+.chronicles-grid.realm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.chronicle-realm{border:1px solid var(--portal-rule);border-top:3px solid var(--realm-accent);background:var(--portal-panel);border-radius:8px;overflow:hidden;min-width:0}
+.chronicle-realm img{display:block;width:100%;height:auto;aspect-ratio:16/8;object-fit:cover}
+.chronicle-realm>div{padding:20px}
+.chronicle-realm h3{color:var(--realm-accent);margin-bottom:8px}
+.chronicle-realm .portal-kicker{color:var(--realm-accent);margin-bottom:8px;font-size:.73rem}
+.chronicle-tradition{border-left:2px solid var(--realm-accent);padding-left:12px;font-style:italic;color:#d6cdbf}
+.chronicles-callout,.road-focus{background:#241e17;border:1px solid #66543b;border-radius:8px;padding:clamp(20px,3vw,30px)}
+.chronicles-callout h2,.road-focus h2{font-size:clamp(1.45rem,3vw,2rem);margin-bottom:10px}
+.road-focus{display:flex;gap:20px;align-items:center;justify-content:space-between;margin-bottom:42px}
+.road-focus>div{min-width:0;max-width:730px}
+.road-focus p:last-child{margin:0}
+.road-focus .portal-btn{flex-shrink:0}
+.road-list{display:grid;gap:11px}
+.road-item{display:grid;grid-template-columns:minmax(152px,200px) minmax(0,1fr);align-items:start;gap:20px;padding:19px 21px;background:var(--portal-panel);border:1px solid var(--portal-rule);border-radius:7px}
+.road-item h3{margin:0 0 7px}
+.road-item p{margin:0 0 8px;color:#d5d0c8}
+.road-item .road-criterion{font-size:.88rem;color:#c4b8a5;margin-bottom:0}
+.road-item a{display:inline-block;margin-top:8px;font-weight:700;font-size:.88rem}
+.road-state{display:flex;align-items:center;gap:8px;line-height:1.4;font-size:.85rem;font-weight:bold;color:#d4cabe;padding-top:5px}
+.road-state span{flex:0 0 10px;width:10px;height:10px;border:1px solid currentColor;border-radius:50%}
+.road-state.tested{color:#97c5a6}
+.road-state.tested span,.road-state.active span{background:currentColor}
+.road-state.active{color:#e5c27c}
+.road-state.next{color:#c3b3df}
+.road-state.planned{color:#b4aca0}
+@media(max-width:850px){.chronicles-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.chronicles-hero{grid-template-columns:minmax(0,1fr)}.chronicles-hero img{min-height:0;height:auto;aspect-ratio:16/8}.chronicles-grid,.chronicles-grid.realm-grid{grid-template-columns:minmax(0,1fr)}.chronicles-jump{margin-bottom:28px;gap:6px}.chronicles-jump a{padding:8px 11px;font-size:.85rem}.chronicles-section{margin-bottom:34px}.road-item{grid-template-columns:minmax(0,1fr);gap:10px;padding:17px}.road-state{padding:0}.road-focus{align-items:flex-start;flex-direction:column;gap:16px}.chronicle-entry{padding:17px}}
